@@ -6,8 +6,16 @@ html {
 
 body {
     text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 :focus-visible {
-    outline: none;
+    outline: 2px solid #10b981;
+    outline-offset: 2px;
+}
+
+::selection {
+    background-color: #d1fae5;
+    color: #0f172a;
 }
